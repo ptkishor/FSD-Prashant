@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image on Click</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    #image-container {
+      margin-top: 20px;
+      display: none; /* initially hidden */
+    }
+    #image-container img {
+      width: 200px;
+      border-radius: 10px;
+    }
+    #image-container p {
+      font-size: 18px;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background: #2874f0;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background: #0a4fb0;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="showImage()">Click Here</button>
+
+  <div id="image-container">
+    <img src="pppp.jpg" alt="Profile Image">
+    <p>In dono ki mausi randi hai</p>
+  </div>
+
+  <script>
+    function showImage() {
+      document.getElementById("image-container").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f1f3f6;
+}
+
+header {
+  background: #2874f0;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+header input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 2px;
+}
+
+header .login-btn {
+  background: white;
+  color: #2874f0;
+  border: none;
+  padding: 8px 12px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+header nav a {
+  margin-left: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.banner {
+  background: #ffeb3b;
+  text-align: center;
+  padding: 20px;
+  font-size: 20px;
+}
+
+.products {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+}
+
+.product {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  text-align: center;
+  width: 200px;
+}
+
+.product img {
+  width: 100%;
+  height: auto;
+}
+
+.product button {
+  background: #2874f0;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+footer {
+  background: #172337;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
